@@ -250,6 +250,9 @@ html:not(.js) .flip-face{position:static;transform:none;min-height:var(--flip-h)
 .mist2-ja{display:block;color:var(--ink2)}
 .more-ex{margin-top:var(--s3)}
 .more-ex summary{display:flex;align-items:center;min-height:var(--tap);cursor:pointer;color:var(--link);font-weight:var(--w-bold)}
+/* 別の綴り(語のページの「別の綴り」・2026-11-28 に足した手書きの規則)。v2 追加の塊の中に書くと gen_v2css.py が消すので、塊の外に置く */
+.variants{margin:0 0 var(--s2);font-size:var(--t4);color:var(--ink2)}
+.variants-l{margin-right:var(--s1)}
 /* ==== v2 追加(統合版の見本・2026-11-13・gen_v2css.py が書く) ==== */
 .k-word .hero{padding-bottom:var(--s3);border-bottom:var(--bw-2) solid var(--rule-strong)}
 .k-word .toc ul{border-top:0}
