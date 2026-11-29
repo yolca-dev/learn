@@ -76,6 +76,7 @@
   --hole-gap:30px;     /* 穴の間隔 */
   --ear:22px;--ear-angle:225deg;          /* カードの角の折り返し */
   --tab-h:34px;
+  --ad-w:240px;        /* 広告の枠の幅(PC の右の欄) */
   --page-max:760px;    /* 紙 1 枚の幅(PC) */
   --wide-max:1120px;   /* 机の幅(PC) */
   --tap:44px;          /* 押せる所の最小 */

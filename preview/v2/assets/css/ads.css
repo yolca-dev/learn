@@ -1,0 +1,17 @@
+/* 広告の枠(2026-11-29・段階 1)。記事(.sheet)の外に 1 つ。スマホは本文の後ろ・PC(1024 以上)は右の欄。追いかけない(sticky・fixed は使わない)。値は全部 tokens.css の変数 */
+.with-ad{max-width:var(--page-max);margin-inline:auto}
+.ad{margin:var(--s5) 0 0;padding:var(--s3) var(--s4);background:var(--paper);border:var(--bw) solid var(--rule);border-radius:var(--r);font-size:var(--t4);box-shadow:var(--paper-sh-s)}
+.ad-tag{margin:0 0 var(--s2);font-size:var(--t5);color:var(--ink2)}
+.ad-link{display:block;min-height:var(--tap);color:var(--ink);text-decoration:none}
+.ad-name{display:block;font-family:var(--f-head);font-weight:var(--w-bold);font-size:var(--t3);color:var(--link);text-decoration:underline;text-decoration-thickness:var(--hair);text-underline-offset:var(--s1)}
+.ad-link:hover .ad-name{text-decoration-thickness:var(--bw-2)}
+.ad-text{display:block;margin-top:var(--s1);color:var(--ink2);overflow-wrap:anywhere}
+@media (min-width:1024px){
+  .with-ad{display:grid;grid-template-columns:minmax(0,var(--page-max)) var(--ad-w);column-gap:var(--s5);align-items:start;justify-content:center;max-width:var(--wide-max)}
+  .with-ad>.sheet{margin-inline:0}
+  .ad{margin-top:0}
+}
+/* スマホ・タブレット: 画面に張り付く「上へ」(.totop・右下)が枠のリンクの右端に重ならないよう、枠の右に空きを取る。ボタン側は変えない */
+@media (max-width:1023px){
+  .ad{margin-right:calc(var(--tap) + var(--gut) + var(--s5))}
+}

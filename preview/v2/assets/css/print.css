@@ -1,5 +1,6 @@
 /* A4 プリント(①覚える ②書き込み練習 ③テスト ④こたえ)。画面では紙の見本、印刷では A4 に 1 枚ずつ。値は全部 tokens.css の変数 */
 .print-bar{margin-bottom:var(--s5)}
+.ad{display:none}
 .a4{max-width:var(--a4-w);margin:0 auto var(--s5);padding:var(--s5);background:var(--print-paper);color:var(--print-ink);box-shadow:var(--paper-sh);font-size:var(--t4);line-height:var(--lh-tight)}
 .a4-head{display:grid;grid-template-columns:1fr auto;grid-template-areas:"t qr" "n qr";gap:var(--s2) var(--s4);padding-bottom:var(--s3);border-bottom:var(--bw-2) solid var(--print-ink)}
 .a4-ttl{grid-area:t;display:flex;align-items:center;gap:var(--s2);font-family:var(--f-head);font-weight:var(--w-bold);font-size:var(--t3)}
